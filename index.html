@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<title>PC Grafika ThreeJS </title>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, user-scalable=no, minimum-scale=1.0, maximum-scale=1.0">
+		<link rel="stylesheet" href="styles.css">
+	</head>
+
+	<script src="js/threejs/build/three.js"></script>
+	<script src="js/threejs/js/controls/OrbitControls.js"></script>
+
+
+
+	<body>
+  <div id="toolbar">
+    <button id="pauseBtn" class="btn">⏸︎ Pause</button>
+    <label>Speed <input id="speed" type="range" min="0" max="8" step="0.1" value="1"> <span id="speedVal">1.0×</span></label>
+    <label><input id="toggleOrbits" type="checkbox" checked> Orbits</label>
+    <label><input id="toggleLabels" type="checkbox" checked> Labels</label>
+    <button id="resetCam" class="btn">Reset camera</button>
+  </div>
+
+  <aside id="sidebar">
+    <h2 id="planetName">Select a body</h2>
+    <div class="badge" id="followBadge" style="display:none;">Following</div>
+    <div class="hr"></div>
+    <div class="kv">
+      <div>Type</div><div class="v" id="p_type">—</div>
+      <div>Radius</div><div class="v" id="p_radius">—</div>
+      <div>Orbit radius</div><div class="v" id="p_orbit">—</div>
+      <div>Orbit period</div><div class="v" id="p_period">—</div>
+      <div>Rotation</div><div class="v" id="p_rotation">—</div>
+      <div>Moons</div><div class="v" id="p_moons">—</div>
+    </div>
+    <div class="hr"></div>
+    <button id="followBtn" class="btn primary" disabled>Follow</button>
+  </aside>
+
+  <div id="hint">Tip: click a planet to see details · Space = pause/play · +/- = speed</div>
+
+  <div id="canvas1"></div>
+  <script src="js/ThreeScene.js"></script>
+</body>
+</html>
